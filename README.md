@@ -1,2 +1,3 @@
-# bitcoin
-Bitcoin Core fork with improved fuzz test runner timeout protection
+# Bitcoin Core
+
+A Bitcoin Core fork focused on improving timeout protection in the fuzz test runner.
